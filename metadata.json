@@ -1,0 +1,8 @@
+{
+  "name": "BriefReady",
+  "description": "AI-powered pre-development requirement analysis platform for software development teams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
