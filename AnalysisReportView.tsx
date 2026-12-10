@@ -16,8 +16,8 @@ import {
   formatFileSize,
   generateMarkdownReport,
   getReadinessStyle,
-} from '../lib/sampleRequirements.ts';
-import type { ProjectAnalysis } from '../types.ts';
+} from './lib/sampleRequirements.ts';
+import type { ProjectAnalysis } from './types.ts';
 
 type SectionTab = 'all' | 'confirmed' | 'ambiguous' | 'missing' | 'conflicting' | 'report';
 
