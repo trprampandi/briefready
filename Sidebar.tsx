@@ -8,7 +8,7 @@ import {
   Plus,
   X,
 } from 'lucide-react';
-import type { Project, User } from '../types.ts';
+import type { Project, User } from './types.ts';
 
 export type ActiveRoute =
   | { view: 'dashboard' }
