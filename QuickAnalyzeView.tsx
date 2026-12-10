@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { FolderPlus, Plus } from 'lucide-react';
-import { api } from '../lib/api.ts';
+import { api } from './lib/api.ts';
 import type { Project } from '../types.ts';
 import { DocumentUploadPanel } from './DocumentUploadPanel.tsx';
 
