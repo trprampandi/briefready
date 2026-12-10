@@ -7,7 +7,7 @@ import {
   Plus,
   Upload,
 } from 'lucide-react';
-import { formatDateTime, formatShortDate, getReadinessStyle } from '../lib/sampleRequirements.ts';
+import { formatDateTime, formatShortDate, getReadinessStyle } from './lib/sampleRequirements.ts';
 import type { DashboardSummary, Project, ProjectAnalysis, User } from '../types.ts';
 
 interface DashboardViewProps {
