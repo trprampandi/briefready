@@ -9,7 +9,7 @@ import {
 } from 'lucide-react';
 import { api } from './lib/api.ts';
 import { formatDateTime, getReadinessStyle } from './lib/sampleRequirements.ts';
-import type { Project, ProjectAnalysis } from '../types.ts';
+import type { Project, ProjectAnalysis } from './types.ts';
 import { AnalysisReportView } from './AnalysisReportView.tsx';
 import { DocumentUploadPanel } from './DocumentUploadPanel.tsx';
 
