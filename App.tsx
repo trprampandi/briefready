@@ -1,16 +1,17 @@
 import { useCallback, useEffect, useState } from 'react';
 import { ChevronRight, Layers, Menu, Plus } from 'lucide-react';
-import { AuthView } from './components/AuthView.tsx';
-import { DashboardView } from './components/DashboardView.tsx';
-import { PreviousAnalysesView } from './components/PreviousAnalysesView.tsx';
-import { ProjectModal } from './components/ProjectModal.tsx';
-import { ProjectsView } from './components/ProjectsView.tsx';
-import { ProjectWorkspaceView } from './components/ProjectWorkspaceView.tsx';
-import { QuickAnalyzeView } from './components/QuickAnalyzeView.tsx';
-import { Sidebar, type ActiveRoute } from './components/Sidebar.tsx';
-import { api } from './lib/api.ts';
-import type { DashboardSummary, Project, User } from './types.ts';
 
+import { AuthView } from './AuthView.tsx';
+import { DashboardView } from './DashboardView.tsx';
+import { PreviousAnalysesView } from './PreviousAnalysesView.tsx';
+import { ProjectModal } from './ProjectModal.tsx';
+import { ProjectsView } from './ProjectsView.tsx';
+import { ProjectWorkspaceView } from './ProjectWorkspaceView.tsx';
+import { QuickAnalyzeView } from './QuickAnalyzeView.tsx';
+import { Sidebar, type ActiveRoute } from './Sidebar.tsx';
+
+import { api } from './api.ts';
+import type { DashboardSummary, Project, User } from './types.ts';
 export default function App() {
   const [user, setUser] = useState<User | null>(null);
   const [checkingAuth, setCheckingAuth] = useState(true);
