@@ -7,7 +7,7 @@ import {
   Sparkles,
   Upload,
 } from 'lucide-react';
-import { SAMPLE_REQUIREMENTS_TEXT, formatFileSize } from '../lib/sampleRequirements.ts';
+import { SAMPLE_REQUIREMENTS_TEXT, formatFileSize } from './lib/sampleRequirements.ts';
 
 interface DocumentUploadPanelProps {
   projectName?: string;
