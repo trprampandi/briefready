@@ -6,7 +6,7 @@ import {
   Search,
   Trash2,
 } from 'lucide-react';
-import { api } from '../lib/api.ts';
+import { api } from './lib/api.ts';
 import { formatDateTime, getReadinessStyle } from '../lib/sampleRequirements.ts';
 import type { ProjectAnalysis, ReadinessStatus } from '../types.ts';
 
