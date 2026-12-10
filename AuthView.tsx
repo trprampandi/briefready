@@ -14,8 +14,8 @@ import {
   ShieldAlert,
   UserPlus,
 } from 'lucide-react';
-import { ApiError, api } from '../lib/api.ts';
-import type { User } from '../types.ts';
+import { ApiError, api } from './lib/api.ts';
+import type { User } from './types.ts';
 
 interface AuthViewProps {
   onSuccess: (user: User) => void;
