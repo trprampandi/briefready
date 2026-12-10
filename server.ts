@@ -5,7 +5,7 @@ import path from 'node:path';
 import express, { type NextFunction, type Request, type Response } from 'express';
 import multer from 'multer';
 import { createServer as createViteServer } from 'vite';
-import { analyzeRequirementsWithGemini, extractTextFromPdfBuffer } from './server/ai.ts';
+import { analyzeRequirementsWithGemini, extractTextFromPdfBuffer } from './ai.ts';
 import {
   OTP_EXPIRY_MINUTES,
   OTP_RESEND_COOLDOWN_SECONDS,
@@ -21,12 +21,12 @@ import {
   recordOtpSendAttempt,
   verifyAuthCode,
   verifyPassword,
-} from './server/db.ts';
+} from './db.ts';
 import {
   getSmtpEnvStatus,
   sendAuthCodeEmail,
-} from './server/email.ts';
-import type { AnalysisResultData, Project, ProjectAnalysis, User } from './src/types.ts';
+} from './email.ts';
+import type { AnalysisResultData, Project, ProjectAnalysis, User } from './types.ts';
 
 interface AuthenticatedRequest extends Request {
   user?: User;
