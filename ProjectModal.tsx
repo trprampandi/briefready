@@ -1,6 +1,6 @@
 import { useState, type FormEvent } from 'react';
 import { X } from 'lucide-react';
-import type { Project } from '../types.ts';
+import type { Project } from './types.ts';
 
 interface ProjectModalProps {
   initialProject?: Project | null;
