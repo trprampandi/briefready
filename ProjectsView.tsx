@@ -8,7 +8,7 @@ import {
   Trash2,
 } from 'lucide-react';
 import { formatShortDate, getReadinessStyle } from './lib/sampleRequirements.ts';
-import type { Project } from '../types.ts';
+import type { Project } from './types.ts';
 
 interface ProjectsViewProps {
   projects: Project[];
