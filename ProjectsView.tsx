@@ -7,7 +7,7 @@ import {
   Search,
   Trash2,
 } from 'lucide-react';
-import { formatShortDate, getReadinessStyle } from '../lib/sampleRequirements.ts';
+import { formatShortDate, getReadinessStyle } from './lib/sampleRequirements.ts';
 import type { Project } from '../types.ts';
 
 interface ProjectsViewProps {
